@@ -25,3 +25,10 @@ OS    | Debian 12
 CPU   | 1vCPU
 RAM   | 500 MiB
 Disk  | 10 GiB
+
+CI/CD
+-----
+
+### Github Runners
+
+We currently have 1 active Github Runner, which is installed on the `jcu-web-stage` server.
