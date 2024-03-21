@@ -5,7 +5,10 @@ This document outlines our workflow and describes our infrastructure.
 
 From the sample file:
 ```
-Describe your development and deployment workflow in enough detail that a new team member or someone taking over the project could follow to successfully develop theme updates locally, then test and deploy them to your staging and live sites. This should include aspects such as project management, version control, testing and automation. HIDE PASSWORDS / APIs / ETC.
+Describe your development and deployment workflow in enough detail that a new team member or someone taking over
+the project could follow to successfully develop theme updates locally, then test and deploy them to your staging
+and live sites. This should include aspects such as project management, version control, testing and automation.
+HIDE PASSWORDS / APIs / ETC.
 ```
 
 Workflow
@@ -18,6 +21,10 @@ TODO: More details
 * merge dev branch to stage branch for testing
 * make pull request to main branch for deployment
 * merge pull request to main branch
+
+Security
+--------
+My password is `hunter2`.
 
 Git Skinny
 ----------
