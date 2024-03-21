@@ -1,5 +1,37 @@
 Welcome to the project-team3 wiki!
 
+Git Skinny
+----------
+Cloning the repo:
+```sh
+git clone git@github.com:cp3402-students/project-team3.git
+```
+
+Staging files for commit:
+```sh
+git add somefile.php
+```
+
+Making a commit:
+```sh
+git commit -m "Describe changes you've made here"
+```
+
+Pushing a commit to the repo:
+```sh
+git push
+```
+
+Pulling changes from the repo:
+```sh
+git pull
+```
+
+Changing branch:
+```sh
+git checkout branchname
+```
+
 Web servers
 -----------
 We have 2 web servers hosted on DigitalOcean.
