@@ -32,6 +32,13 @@ Changing branch:
 git checkout branchname
 ```
 
+### Branches
+Name    | Description
+--------|------------
+`main`  | The master branch that's automatically deployed to the production server - Only tested and working code should go here
+`stage` | This branch is for testing code. Commits to this branch are automatically deployed to the staging server. Feel free to break stuff here!
+`dev`   | Our main development branch. Work-in-progress code should go here, and it's the branch we use more frequently.
+
 Web servers
 -----------
 We have 2 web servers hosted on DigitalOcean.
