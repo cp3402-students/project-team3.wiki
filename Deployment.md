@@ -78,7 +78,7 @@ If a team member does not have their own local development environment the below
  -  Open a browser and navigate to localhost:8080 (default) and follow the prompts to finalize the WordPress installation.
  - In the future use either Docker commands or the Docker Desktop application to start/stop the Docker environment.
 
-*From here the repo should be cloned into the themes folder ($project-folder\wordpress\wp-content\themes\$our-theme-name) -  I'll add documentation for this later -- Bradman*
+*From here the repo should be cloned into the themes folder ($project-folder/wp-content/themes/u3a-theme/*) -  I'll add documentation for this later -- Bradman*
 
 Workflow
 --------
