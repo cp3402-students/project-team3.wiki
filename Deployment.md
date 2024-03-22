@@ -12,10 +12,11 @@ aspects such as project management, version control, testing and automation.
 HIDE PASSWORDS / APIs / ETC.
 ```
 
-Local Development Environment Setup
+Local Development Environment & Git Setup
 --------
 If a team member does not have their own local development environment the below outlines setting up a local development environment using Docker.
 
+### Docker Install
 - Install [Docker](https://docs.docker.com/get-docker/)
 	- Make sure Hyper-V is enabled in Windows.
 - Create a Docker Compose config
@@ -78,7 +79,15 @@ If a team member does not have their own local development environment the below
  -  Open a browser and navigate to localhost:8080 (default) and follow the prompts to finalize the WordPress installation.
  - In the future use either Docker commands or the Docker Desktop application to start/stop the Docker environment.
 
-*From here the repo should be cloned into the themes folder ($project-folder/wp-content/themes/u3a-theme/*) -  I'll add documentation for this later -- Bradman*
+### Clone Project Repo
+- Inside your project directory you should now have a directory called 'wordpress'
+- Navigate to wordpress/wp-content/themes/
+- Run ```git clone https://github.com/cp3402-students/project-team3 u3a-theme ```
+    - This should create a folder called u3a-theme that contains the repo
+- Add your name to the "Team Members" section in the README.md
+- Commit your change (```git commit -m "Add my-name to team members"```)
+- Push the changes back to the remote (```git push```)
+- Check the project repo on GitHub to make sure Git is working correctly 
 
 Workflow
 --------
