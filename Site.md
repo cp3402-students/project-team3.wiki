@@ -1,13 +1,13 @@
-# Site Documentation
+# Site Summary
 
-This document outlines our workflow and describes our infrastructure.
+This document outlines how to maintain the site for our project.
 
 From the sample file:
 ```
-Think about someone (perhaps the client) who already knows WordPress 
+Think about someone (perhaps the client) who already knows WordPress
 taking over therunning of the site itself: how do they add new content
 – as a page or a post? In what category? Youmay have used a plugin for
 a calendar of events or something, which needs to be described. 
-Do notrecreate WordPress documentation, but clearly explain to the client’s
-site maintainer how thisparticular site is organised and can be updated
+Do notrecreate WordPress documentation, but clearly explain to the 
+client’s site maintainer how thisparticular site is organised and can be updated.
 ```
