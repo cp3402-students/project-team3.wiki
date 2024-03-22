@@ -1,5 +1,4 @@
 # Site Documentation
-==========
 
 This document outlines our workflow and describes our infrastructure.
 
