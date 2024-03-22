@@ -19,7 +19,7 @@ If a team member does not have their own local development environment the below
 - Install [Docker](https://docs.docker.com/get-docker/)
 	- Make sure Hyper-V is enabled in Windows.
 - Create a Docker Compose config
-        - Create a folder for the project
+	- Create a folder for the project
 	- In the directory for the project create "docker-compose.yaml"
 	- Add 
 		```
