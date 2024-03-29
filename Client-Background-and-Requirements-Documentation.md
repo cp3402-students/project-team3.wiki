@@ -23,8 +23,6 @@
 - Primarily aged 55-65, with a notable proportion of members in the 70-80 age range. The design and functionality should cater to the preferences and needs of this demographic, emphasizing simplicity and accessibility.
 
 ### Functionalities:
-
-### Functionalities:
 - **PDF Downloads**: Ensure the website supports easy downloading of course materials in PDF format.
 - **Course Management**: Enable straightforward processes for administrators to add and update course materials.
 - **Interactive Forums**: Incorporate discussion forums to facilitate member interaction.
