@@ -1,5 +1,5 @@
-Deployment
-==========
+## Overview
+-----------
 
 This document outlines our workflow and describes our infrastructure.
 
@@ -12,7 +12,7 @@ aspects such as project management, version control, testing and automation.
 HIDE PASSWORDS / APIs / ETC.
 ```
 
-Local Development Environment & Git Setup
+## Local Development Environment & Git Setup
 --------
 If a team member does not have their own local development environment the below outlines setting up a local development environment using Docker.
 
@@ -89,7 +89,7 @@ If a team member does not have their own local development environment the below
 - Push the changes back to the remote (```git push```)
 - Check the project repo on GitHub to make sure Git is working correctly 
 
-Workflow
+## Workflow
 --------
 TODO: More details
 * clone repo
@@ -100,11 +100,11 @@ TODO: More details
 * make pull request to main branch for deployment
 * merge pull request to main branch
 
-Security
+## Security
 --------
 My password is `hunter2`.
 
-Git Skinny
+## Git Skinny
 ----------
 Cloning the repo:
 ```sh
@@ -143,7 +143,7 @@ Name    | Description
 `stage` | This branch is for testing code. Commits to this branch are automatically deployed to the staging server. Feel free to break stuff here!
 `dev`   | Our main development branch. Work-in-progress code should go here, and it's the branch we use more frequently.
 
-Web servers
+## Web servers
 -----------
 We have 2 web servers hosted on DigitalOcean.
 
@@ -169,7 +169,7 @@ CPU   | 1vCPU
 RAM   | 500 MiB
 Disk  | 10 GiB
 
-CI/CD
+## CI/CD
 -----
 
 ### Github Runners
