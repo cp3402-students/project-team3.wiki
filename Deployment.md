@@ -1,5 +1,4 @@
 ## Overview
------------
 
 This document outlines our workflow and describes our infrastructure.
 
@@ -13,7 +12,6 @@ HIDE PASSWORDS / APIs / ETC.
 ```
 
 ## Local Development Environment & Git Setup
---------
 If a team member does not have their own local development environment the below outlines setting up a local development environment using Docker.
 
 ### Docker Install
@@ -90,7 +88,6 @@ If a team member does not have their own local development environment the below
 - Check the project repo on GitHub to make sure Git is working correctly 
 
 ## Workflow
---------
 TODO: More details
 * clone repo
 * checkout dev branch
@@ -101,11 +98,9 @@ TODO: More details
 * merge pull request to main branch
 
 ## Security
---------
 My password is `hunter2`.
 
 ## Git Skinny
-----------
 Cloning the repo:
 ```sh
 git clone git@github.com:cp3402-students/project-team3.git
@@ -144,7 +139,6 @@ Name    | Description
 `dev`   | Our main development branch. Work-in-progress code should go here, and it's the branch we use more frequently.
 
 ## Web servers
------------
 We have 2 web servers hosted on DigitalOcean.
 
 ### Production server
@@ -170,7 +164,6 @@ RAM   | 500 MiB
 Disk  | 10 GiB
 
 ## CI/CD
------
 
 ### Github Runners
 

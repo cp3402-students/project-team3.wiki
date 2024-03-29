@@ -1,5 +1,4 @@
 ## Overview
----------
 This document outlines how to maintain the site for our project.
 
 From the sample file:

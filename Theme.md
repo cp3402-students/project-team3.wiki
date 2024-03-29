@@ -1,5 +1,4 @@
 ## Overview
------------
 This document outlines our theme and how to continue development of the theme.
 
 From the sample file:
