@@ -12,7 +12,7 @@ HIDE PASSWORDS / APIs / ETC.
 ```
 
 ## Local Development Environment & Git Setup
-If a team member does not have their own local development environment the below outlines setting up a local development environment using Docker.
+> If a team member does not have their own local development environment the below outlines setting up a local development environment using Docker.
 
 ### Docker Install
 - Install [Docker](https://docs.docker.com/get-docker/)
@@ -88,6 +88,8 @@ If a team member does not have their own local development environment the below
 - Check the project repo on GitHub to make sure Git is working correctly 
 
 ## Workflow
+> Section detailing the general workflow process used in the development and deployment of u3a-theme.
+
 TODO: More details
 * clone repo
 * checkout dev branch
@@ -101,6 +103,8 @@ TODO: More details
 My password is `hunter2`.
 
 ## Git Skinny
+>Git command reference sheet
+
 Cloning the repo:
 ```sh
 git clone git@github.com:cp3402-students/project-team3.git
@@ -132,6 +136,8 @@ git checkout branchname
 ```
 
 ### Branches
+> Section detailing the branches in use for the development and deployment of u3a-theme.
+
 Name    | Description
 --------|------------
 `main`  | The master branch that's automatically deployed to the production server - Only tested and working code should go here
@@ -142,15 +148,15 @@ Name    | Description
 We have 2 web servers hosted on DigitalOcean.
 
 ### Production server
-Field | Value
-------|------------
-Name  | jcu-web-prod
-IP    | 170.64.204.10
-FQDN  | N/A
-OS    | Debian 12
-CPU   | 1vCPU
-RAM   | 500 MiB
-Disk  | 10 GiB
+| Field | Value         |
+| ----- | ------------- |
+| Name  | jcu-web-prod  |
+| IP    | 170.64.204.10 |
+| FQDN  | N/A           |
+| OS    | Debian 12     |
+| CPU   | 1vCPU         |
+| RAM   | 500 MiB       |
+| Disk  | 10 GiB        |
 
 ### Staging server
 Field | Value

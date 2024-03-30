@@ -11,7 +11,7 @@ WordPress theme development, only what is specific to your theme.
 ```
 
 ## U3A Style Guide
-> A section explaining any design decisions made about the U3A project.
+> Section explaining any design decisions made about the U3A project.
 > What colours? What font-families? etc.
 ### Website Colours
 
@@ -49,7 +49,7 @@ e.g. header CTA, homepage CTA, etc.
 	- taken from the original U3A Online logo
 
 ## Theme Design Process
-> A section detailing the design process followed in this project.  
+> Section detailing the design process followed in this project.  
 > (Assume we were going to create a second theme for a second client - what is the process?)  
 
 1. Review all current content and material provided.
@@ -64,7 +64,7 @@ e.g. header CTA, homepage CTA, etc.
 - 
 
 ## File Overview
-> A section explaining files specific the this theme, not generally to WordPress or underscores.
+> Section explaining files specific the this theme, not generally to WordPress or underscores.
 ### File Name
 - File description
 - What should this file be used for?

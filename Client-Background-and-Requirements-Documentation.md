@@ -1,5 +1,5 @@
 ## Client Background and Requirements for the Website Project:
-
+> Notes from initial meeting (lecture) with Glen from U3A online.
 ### Client:
 - **Client**: Glen, associated with U3A Online.
 
