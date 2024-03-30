@@ -18,7 +18,7 @@ WordPress theme development, only what is specific to your theme.
 #### Main
 These are the primary colours of the website. We decided on a a lighter blue than the current site as the primary colour. We went with a light blue background to reduce eye strain and increase contrast.
 
-[<img src="./design/u3a-primary-colors.png" width="550"/>](./design/u3a-primary-colors.png)
+[<img src="./design/u3a-primary-colors.png" width="650"/>](./design/u3a-primary-colors.png)
 
 - **\#2D69A7** - Primary colour
 	- header/footer background
@@ -37,7 +37,7 @@ These are the primary colours of the website. We decided on a a lighter blue tha
 These colours are to be used to draw attention anywhere the primary colours are used. 
 e.g. header CTA, homepage CTA, etc.
 
-[<img src="./design/u3a-contrast-colors.png" width="450"/>](./design/u3a-primary-colors.png)
+[<img src="./design/u3a-contrast-colors.png" width="550"/>](./design/u3a-primary-colors.png)
 
 - **\#E1631F** - Dark contrast colour
 	- header CTA button
