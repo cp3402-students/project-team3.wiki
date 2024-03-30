@@ -1,5 +1,5 @@
-Welcome to the project-team3 wiki!
-The repository hosts the code for the U3A-theme.
+Welcome to the project-team3 wiki!  
+The repository hosts the code for the U3A-theme.  
 The wiki contains all project documentation.
 
 # Project Documentation
