@@ -5,13 +5,14 @@ From the sample file:
 ```
 This page should help a new developer to continue developing your theme.
 Include relevant information about what features your theme has, files 
-that would need editing, designdecisions, colours, etc. You do not need 
-to produce a serious design document or reproduce basicdetails about
+that would need editing, design decisions, colours, etc. You do not need 
+to produce a serious design document or reproduce basic details about
 WordPress theme development, only what is specific to your theme.
 ```
 
 ## U3A Style Guide
-
+> A section explaining any design decisions made about the U3A project.
+> What colours? What font-families? etc.
 ### Website Colours
 
 #### Main
@@ -48,6 +49,8 @@ e.g. header CTA, homepage CTA, etc.
 	- taken from the original U3A Online logo
 
 ## Theme Design Process
+> A section detailing the design process followed in this project.  
+> (Assume we were going to create a second theme for a second client - what is the process?)  
 
 1. Review all current content and material provided.
 2. Create initial drafts of website layout in Figma
@@ -59,3 +62,11 @@ e.g. header CTA, homepage CTA, etc.
 - Begin theme development
 	- Commit the starter theme ([underscores](https://underscores.me/))
 - 
+
+## File Overview
+> A section explaining files specific the this theme, not generally to WordPress or underscores.
+### File Name
+- File description
+- What should this file be used for?
+- What is in this file?
+- etc
