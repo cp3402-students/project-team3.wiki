@@ -17,13 +17,13 @@ WordPress theme development, only what is specific to your theme.
 #### Main
 These are the primary colours of the website. We decided on a a lighter blue than the current site as the primary colour. We went with a light blue background to reduce eye strain and increase contrast.
 
-[[u3a-primary-colors.png | U3AOnline Primary Colour Swatches]]
+[[/design/u3a-primary-colors.png | U3AOnline Primary Colour Swatches]]
 
 #### High Contrast
 These colours are to be used to draw attention anywhere the primary colours are used. 
 e.g. header CTA, homepage CTA, etc.
 
-[[u3a-contrast-colors.png | U3AOnline High Contrast Colour Swatches]]
+[[/design/u3a-contrast-colors.png | U3AOnline High Contrast Colour Swatches]]
 
 ## Theme Design Process
 
