@@ -19,12 +19,28 @@ These are the primary colours of the website. We decided on a a lighter blue tha
 
 [<img src="./design/u3a-primary-colors.png" width="550"/>](./design/u3a-primary-colors.png)
 
+- \#2D69A7 - The primary colour
+	- header/footer background
+	- primary-button background
+- \#3C82CB - The secondary colour
+	- secondary-button outlines
+- \#E2ECFF - The primary background colour
+	- all page backgrounds
+- \#FFFFFF - Tertiary colour
+	- primary-button outlines
+	- Used to create more contrast between primary and background primary
 #### High Contrast
 These colours are to be used to draw attention anywhere the primary colours are used. 
 e.g. header CTA, homepage CTA, etc.
 
 [<img src="./design/u3a-contrast-colors.png" width="450"/>](./design/u3a-primary-colors.png)
 
+- \#E1631F - Dark contrast colour
+	- header CTA button
+- \#FEE199 -  Medium contrast colour
+	- contact information in header
+- \#F7FF86 - High contrast colour
+	- taken from the original U3A Online logo
 ## Theme Design Process
 
 1. Review all current content and material provided.
