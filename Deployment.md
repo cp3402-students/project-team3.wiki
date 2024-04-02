@@ -120,6 +120,18 @@ The general workflow for adding features to u3a-theme is as follows:
 	- This member then reviews the changes to make sure no in-development code has made it through the staging server tests
 	- This member then merges the pull request to main.
 - This will then activate a separate GitHub runner which pushes the content of the 'main' branch to the live server.
+
+### Keeping up to date
+- The team runs weekly meetings (stand-up) at the conclusion of a sprint (week)
+- The project is tracked in Trello - see Discord #resources-and-links for link to Trello board.
+	- The expectation is that next actions is a list of things that you will achieve in the next sprint (week)
+	- Trello also contains team expectation documentation
+- Discord is the primary communication method
+	- Integrated are:
+		- GitHub
+			- #git-trello-updates displays any commits, merges, etc on any branch once it pushed back to the GitHub.
+		- Trello via Zapier
+			- #git-trello-updates posts a message anytime a card is placed into the "Done" list.
 ## Security
 My password is `hunter2`.
 
