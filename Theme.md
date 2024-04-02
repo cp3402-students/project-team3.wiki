@@ -59,7 +59,7 @@ e.g. header CTA, homepage CTA, etc.
 4. Finalise a general design
 	- This can be a single page or multiple, but the goal should be to have all members on the same page about the general design direction of the site before theme development starts
 	- The finalised design is still subject to change in the development process as we iterate through the processes
-- Begin theme development
+5. Begin theme development
 	- Commit the starter theme ([underscores](https://underscores.me/))
 - 
 
