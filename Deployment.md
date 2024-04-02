@@ -79,7 +79,7 @@ HIDE PASSWORDS / APIs / ETC.
 
 ### Clone Project Repo
 - Inside your project directory you should now have a directory called 'wordpress'
-- Navigate to wordpress/wp-content/themes/
+- Navigate to ```wordpress/wp-content/themes/ ```
 - Run ```git clone https://github.com/cp3402-students/project-team3 u3a-theme ```
     - This should create a folder called u3a-theme that contains the repo
 - Add your name to the "Team Members" section in the README.md
@@ -90,15 +90,36 @@ HIDE PASSWORDS / APIs / ETC.
 ## Workflow
 > Section detailing the general workflow process used in the development and deployment of u3a-theme.
 
-TODO: More details
-* clone repo
-* checkout dev branch
-* make changes
-* commit changes
-* merge dev branch to stage branch for testing
-* make pull request to main branch for deployment
-* merge pull request to main branch
+### Initialising 
+The general workflow for adding features to u3a-theme is as follows:
+- Clone the repo
+	- The repository is designed to be placed inside ```wordpress/wp-content/themes/u3a-theme``` in your local development environment. No LDE? [See above](https://github.com/cp3402-students/project-team3/wiki/Deployment#local-development-environment--git-setup).
+	- Run ```git clone https://github.com/cp3402-students/project-team3 u3a-theme``` from inside /themes/ to clone the repo to the correct folder.
 
+### Developing
+- Before developing any features for the theme, first checkout the correct branch.
+	- [Branch Details](https://github.com/cp3402-students/project-team3/wiki/Deployment#branches)
+	- Run ```git fetch origin ``` to fetch all branches of the project
+	- Run ```git checkout dev``` to switch to the developer branch
+- While on the 'dev' branch you can now freely make and commit changes
+- When you are done committing changes you can push the changes back to the remote so the team can continue working on that feature.
+
+### Adding client content for testing
+- This should be done on the staging server and then exported and brought into your local development environment if necessary.
+- This way the content is all in one place and can easily be migrated to the live server when it is ready.
+### Testing on the staging server
+- When the 'dev' branch is ready for testing it is merged with  the 'stage' branch
+	- ```git checkout stage```
+	- ```git merge dev```
+	- ```git push```
+- When the staging branch is updated a GitHub runner on the repo pushes these changes to the remote on the staging server so the theme can be seen in a semi-live environment for testing.
+
+### Deploying the theme to the live server
+- When testing is complete, make a pull request to the main branch for deployment.
+- Assign another member of the team as the reviewer of the pull request.
+	- This member then reviews the changes to make sure no in-development code has made it through the staging server tests
+	- This member then merges the pull request to main.
+- This will then activate a separate GitHub runner which pushes the content of the 'main' branch to the live server.
 ## Security
 My password is `hunter2`.
 
