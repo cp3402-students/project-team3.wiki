@@ -65,8 +65,20 @@ e.g. header CTA, homepage CTA, etc.
 
 ## File Overview
 > Section explaining files specific the this theme, not generally to WordPress or underscores.
-### File Name
+### Example File Name
 - File description
 - What should this file be used for?
 - What is in this file?
 - etc
+### style.css
+#### Description
+As we aren't using any CSS pre-processor all styling is done inside style.css. Any styling not part of the initial underscores style.css should be added under the comment containing "u3a custom". 
+
+From there it is a matter of adding any styling under the appropriate sub-comment, e.g. Global, Header, etc.
+
+#### File Layout
+There are two sections relevant for our theme development.
+1. # Variables
+	- This contains all variables for use throughout the theme. e.g. primary-website-colour, etc.
+2. # u3a Custom
+	- This heading contains all styling, sorted by sub-heading comments. 
