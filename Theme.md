@@ -83,3 +83,13 @@ There are two sections (find via comment of heading) relevant for our theme deve
 	- This contains all variables for use throughout the theme. e.g. primary-website-colour, etc.
 2. \# u3a Custom
 	- This heading contains all styling, sorted by sub-heading comments. 
+
+### template-tags.php
+#### Description
+Controls the custom template tags from the theme and from underscores.
+
+#### File Use
+##### Frontpage custom call to action as a post_thumbnail()
+- We use the post_thumbnail function to enable support for featured images of pages and posts.
+- If the page is the front page, i.e. the home page
+	- We use the featured image as the call to action sections background.
