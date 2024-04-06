@@ -72,7 +72,7 @@ HIDE PASSWORDS / APIs / ETC.
 	- Change the given user credentials in the docker-compose file.
 - Navigate to project directory and run the below command to create the Docker containers by downloading the images from the Docker Hub.
 	```
-		docker-compose up
+  docker-compose up
 	```
  -  Open a browser and navigate to localhost:8080 (default) and follow the prompts to finalize the WordPress installation.
  - In the future use either Docker commands or the Docker Desktop application to start/stop the Docker environment.
