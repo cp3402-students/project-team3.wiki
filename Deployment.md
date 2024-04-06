@@ -21,7 +21,7 @@ HIDE PASSWORDS / APIs / ETC.
 	- Create a folder for the project
 	- In the directory for the project create "docker-compose.yaml"
 	- Add 
-		```
+		```yaml
 		version: "3.6"
 		services:
 		 wordpress:
