@@ -127,6 +127,30 @@ The general workflow for adding features to u3a-theme is as follows:
 			- #git-trello-updates displays any commits, merges, etc on any branch once it pushed back to the GitHub.
 		- Trello via Zapier
 			- #git-trello-updates posts a message anytime a card is placed into the "Done" list.
+### Branch Overview
+
+```mermaid
+%%{init: { 'logLevel': 'debug', 
+'theme': 'base' } }%%
+gitGraph
+	commit
+    branch stage
+    branch dev
+    checkout stage
+    checkout dev
+    commit
+    commit
+    commit
+    commit
+    checkout stage
+    merge dev tag:"test dev"
+    checkout main
+    merge stage tag:"pull request to main"
+    checkout dev
+    commit
+    commit
+    commit
+```
 ## Security
 My password is `hunter2`.
 
