@@ -47,11 +47,11 @@ e.g. header CTA, homepage CTA, etc.
 > (Assume we were going to create a second theme for a second client - what is the process?)  
 
 1. Review all current content and material provided.
-2. Create initial drafts of website layout in Figma
+2. Create initial drafts of theme layouts in Figma
 	- Figma links are accessed via the Discord #resources-and-links (I would directly link here if this were a private Design Document)
 3. Review the proposed designs as a team
 4. Finalise a general design
-	- This can be a single page or multiple, but the goal should be to have all members on the same page about the general design direction of the site before theme development starts
+	- This can be a single page or multiple, but the goal should be to have all team members on the same page about the general design direction of the theme before development begins
 	- The finalised design is still subject to change in the development process as we iterate through the processes
 5. Begin theme development
 	- Commit the starter theme ([underscores](https://underscores.me/))
