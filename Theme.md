@@ -89,3 +89,14 @@ Controls the custom template tags from the theme and from underscores.
 	- If the page is the frontpage
 		- We use the featured image as the call to action sections background.
 		- We add the most recent announcement section below the post thumbnail
+
+### page-courses.php
+#### Description
+This is a custom page template for any page with the $slug "courses".
+
+#### File Use
+- This should be used to handle any additional templating for displaying all courses
+- Current Use:
+	- Displays all courses separated by sub-categories subjects.
+	- If the user is a member it allows them to click "View Course" otherwise it displayed a call to action for the user to sign-up.
+
