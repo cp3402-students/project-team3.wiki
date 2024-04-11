@@ -88,16 +88,16 @@ This customizer section allows you to control the site-text displayed in the hea
 ## Announcements
 > Section explaining how to create new, or edit current announcements.
 
-Announcements are viewed as either individual announcements, all announcements, or the single most recent announcement on the homepage. As such announcements are stored as WordPress posts with the category "announcement".
+Announcements are viewed as either individual announcements, all announcements, or the single most recent announcement on the homepage. As such announcements are stored as WordPress posts with the category "announcements".
 
 ### At a Glance
 - Posts
-- Category: announcement
+- Category: announcements
 ### Creating an announcement
 - Create a new post
 - Make the title of the post the heading of the announcement
 - Create any body/text of the announcement you prefer using the WordPress editor
-- Add the category "announcement" to the post.
+- Add the category "announcements" to the post.
 - Publish the post
 - The announcement should now be displayed on the homepage (most recent announcement), in the all announcements page and be available on its own post page.
 ### Editing an existing announcement
@@ -113,7 +113,7 @@ Courses are accessed through the "Course" page which uses the course custom temp
 
 #### At a Glance
 - Posts
-- Category: "course"
+- Category: "courses"
 	- Sub-category:  The subject of the course ("history") OR "course with a leader" for courses with tutors.
 - Embed PDFs under "Details" blocks so they can opened/closed.
 - Embed PDFs as "Files"
@@ -126,7 +126,7 @@ Courses are accessed through the "Course" page which uses the course custom temp
 - Fill the details of the course using the WordPress editor
 	- Embed the course PDFs inside "Details" blocks to allow users to open/close PDF parts.
 	- PDFs can be embedded using the "File" block
-- Add the category "course"
+- Add the category "courses"
 	- If the course is not tutor led, select (or create) an appropriate sub-category of course that is the courses subject. e.g. "history".
 	- If the course is tutor led, select the sub-category "course with a leader".
 - In order to facilitate member discussion make sure comments are enabled for these posts
