@@ -202,7 +202,7 @@ Changing branch:
 git checkout branchname
 ```
 
-### Branches
+## Branches
 > Section detailing the branches in use for the development and deployment of u3a-theme.
 
 Name    | Description
@@ -212,7 +212,7 @@ Name    | Description
 `dev`   | Our main development branch. Work-in-progress code should go here, and it's the branch we use more frequently.
 
 ## Web servers
-We have 2 web servers hosted on DigitalOcean.
+> We have 2 web servers hosted on DigitalOcean. This section outlines the details of each server.
 
 ### Production server
 | Field | Value         |
@@ -238,9 +238,24 @@ Disk  | 10 GiB
 
 ## CI/CD
 
-### Github Runners
+### GitHub Runners
 
-We currently have 1 active Github Runner, which is installed on the `jcu-web-stage` server.
+We currently have 2 active GitHub Runners, which are installed on the `jcu-web-stage` and `jcu-web-prod` servers.
+
+#### Restarting the Runners
+The runners can sometimes fail to build and push. If this occurs the following steps should allow you to fix the issue and force the GitHub Action to work.
+
+1. SSH into the appropriate server
+	- SEE: [Web Servers]() & [Branches]() for details.
+2. Run the below command on the server to navigate to where the actions runner is located
+	```
+	cd /opt/github/runner/actions-runner
+	```
+3. Run the below command to restart the GitHub runner
+	```
+	./svc .sh start
+	```
+4. Manually trigger the jobs that failed from inside [GitHub Actions](https://github.com/cp3402-students/project-team3/actions)
 
 ## Security
 My password is `hunter2`. /s
