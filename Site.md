@@ -115,9 +115,14 @@ Courses are accessed through the "Course" page which uses the course custom temp
 - Posts
 - Category: "course"
 	- Sub-category:  The subject of the course ("history") OR "course with a leader" for courses with tutors.
+- Embed PDFs under "Details" blocks so they can opened/closed.
+- Embed PDFs as "Files"
+- **Note**: Make sure a "More" block is inserted before the PDFs / Details blocks so that users cannot see them in the excerpts.
 ### Creating a new course
 - Create a new post
 - Make the title of the post the title of the course
+- Add a paragraph containing the description of the course
+- Add a "More" block so that the following content is not displayed in excerpts to non-members.
 - Fill the details of the course using the WordPress editor
 	- Embed the course PDFs inside "Details" blocks to allow users to open/close PDF parts.
 	- PDFs can be embedded using the "File" block
