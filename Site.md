@@ -12,7 +12,7 @@ From the sample file:
 ## The Theme Customizer
 > Section explaining the U3A Theme customizer options.
 
-At the top of the homepage an image will be displayed with a call to action section displayed over it. This is part of the U3A theme is editable in the WordPress Theme Customizer.
+The theme customizer is part of WordPress, but the U3A Theme has additonal custom functionality inside the customizer. This section covers all of the fields in the customizer, what they change, and how to change them.
 
 ### At a Glance ( What is available for editing in the customizer? )
 - Site Identity
