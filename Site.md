@@ -30,6 +30,43 @@ At the top of the homepage an image will be displayed with a call to action sect
 	- The information displayed in the header 
 		- Phone number, email, etc.
 
+### Site Identity
+
+This customizer section is used for controlling the Logo, Tagline and Icon of the site. 
+
+The logo is only displayed inside the header.
+The tagline is also only displayed inside the header alongside the logo.
+The icon is displayed on all pages in the browser tab.
+
+### Homepage Control
+
+This customizer section is entirely custom to the U3A Theme.
+The section controls the "hero" section on the homepage. This section is what displays the image and text on that image on the homepage.
+
+#### Visitor vs Non-member vs Member
+An important discussion for this customizer section is what is a visitor, non-member and member as the homepage section displays different information to different users based on this criteria.
+
+A visitor is:
+- A user that is not logged in
+
+A non-member is:
+- A user that is logged in but not a paying member of U3A Online
+
+A member is:
+- A user that is a paying member of U3A Online
+
+#### Customizer Options
+- Call to Action Heading
+	- This is the text for the large heading displayed over the image.
+- Call to Action Text
+	- This is the text displayed under the heading
+- Call to Action Button Text
+	- The text on the button
+- Call to Action Button Link
+	- This is where the button should link to
+		- For example, if visitors are being called to register an account it might point to $main-url/register/
+
+
 ## Announcements
 > Section explaining how to create new, or edit current announcements.
 
