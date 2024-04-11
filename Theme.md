@@ -55,7 +55,17 @@ e.g. header CTA, homepage CTA, etc.
 	- The finalised design is still subject to change in the development process as we iterate through the processes
 5. Begin theme development
 	- Commit the starter theme ([underscores](https://underscores.me/))
-- 
+	- Development Workflow ( for more see: [Deployment Documentation](Deployment.md))
+		- `dev` branch
+			- Any changes made to the theme that are not ready for testing on the staging server
+		- `stage` branch
+			- Once the changes are ready to be tested on the staging server merge `dev` into `stage` 
+			- The GitHub runner will automatically build and deploy `stage` to the staging server
+		- `main` branch
+			- Once the development code has been tested on staging create a pull request to merge `stage` into `main`.
+				- Make the request reviewer another team member
+				- This is the place to document any changes that still need to be made before the request can be approved.
+			- Once the request is approved the GitHub runner will automatically build and deploy `main` to the production server. 
 
 ## File Overview
 > Section explaining files specific the this theme, not generally to WordPress or underscores.
