@@ -83,7 +83,9 @@ There are two sections (find via comment of heading) relevant for our theme deve
 Controls the custom template tags from the theme and from underscores.
 
 #### File Use
-##### Frontpage custom call to action as a post_thumbnail()
-- We use the post_thumbnail function to enable support for featured images of pages and posts.
-- If the page is the front page, i.e. the home page
-	- We use the featured image as the call to action sections background.
+##### `post_thumbnail()` as part of the Hero Section
+- By default the `post_thumbnail` function enables support for featured images of pages and posts.
+- Our theme extends this by using the post thumbnail on the homepage as part of the hero section.
+	- If the page is the frontpage
+		- We use the featured image as the call to action sections background.
+		- We add the most recent announcement section below the post thumbnail
