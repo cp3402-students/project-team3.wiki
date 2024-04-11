@@ -157,5 +157,23 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 	- Format: {Date} - Your GEMS Newsletter for {Month} {Year} 
 	- Everything after the - should link to the GEMS newsletter
 
+## Plugins 
+> Section overviewing the plugins in use in the prototype site.
+
+### Contact Form 7
+
+This is used to create the contact us form on the "Contact Us" page. 
+
+#### Editing the Form
+- The form can be edited by going to `/wp-admin/`
+- !!!Steps here to edit form
+
+### Ultimate Team Member
+
+This is used to allow user registration and login pages. It controls the login page and user registration form.
+
+### Changing the Registration Form
+- !!! steps
+
 
 
