@@ -12,6 +12,10 @@ From the sample file:
 ### Docker Install
 - Install [Docker](https://docs.docker.com/get-docker/)
 	- Make sure Hyper-V is enabled in Windows.
+		- Right click on the Windows button & select "Apps and Features"
+		- Select **Program and Features** under related settings
+		- Select **Turn Windows Features on or off**
+		- Select **Hyper-V** and click **OK**
 - Create a Docker Compose config
 	- Create a folder for the project
 	- In the directory for the project create "docker-compose.yaml"
