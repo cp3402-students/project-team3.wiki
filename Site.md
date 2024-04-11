@@ -164,6 +164,8 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 	- Format: {Date} - Your GEMS Newsletter for {Month} {Year} 
 	- Everything after the - should link to the GEMS newsletter
 
+
+TODO: Adding a Local U3A.
 ## Plugins 
 > Section overviewing the plugins in use in the prototype site.
 
