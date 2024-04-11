@@ -10,26 +10,23 @@ From the sample file:
 >- [WordPress Documentation Overview](https://wordpress.org/documentation/overview/)
 ## Announcements
 > Section explaining how to create new, or edit current announcements.
-### Creating a new announcement
-- Navigate to $main-url/wp-admin/
-- Select posts on the top left of the page
-	- {image here}
-- Click "Add a new post"
-- Add a title and text to the announcement
-- Top right click settings
-	- {image here}
-- Click on the "Categories" section
-	- Select "Announcement" as the category
-- Publish or schedule the announcement (top right)
+
+Announcements are viewed as either individual announcements, all announcements, or the single most recent announcement on the homepage. As such announcements are stored as WordPress posts with the category "announcement".
+
+### At a Glance
+- Posts
+- Category: announcement
+### Creating an announcement
+- Make a new post
+- Make the title of the post the heading of the announcement
+- Create any body/text of the announcement you prefer using the WordPress editor
+- Add the category "announcement" to the post.
 ### Editing an existing announcement
-- Navigate to $main-url/wp-admin/
-- Select posts on the top left of the page
-	- {image here}
-- Either find the post in the list or use the search in the top right to find the post
-- Hover the title of the post and click "Edit"
-	- {image here}
-- Make changes to the announcement
-- Publish or schedule the announcement (top right)
+- Find the announcement either in wp-admin or in the front-end of the site
+- Select edit
+- Make any appropriate changes
+- Publish the edited announcement
+- It should update everywhere announcements are displayed.
 ## Courses
 > Section explaining how to create new, or edit current course pages
 ### An overview of courses
