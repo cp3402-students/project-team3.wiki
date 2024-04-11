@@ -21,6 +21,8 @@ Announcements are viewed as either individual announcements, all announcements, 
 - Make the title of the post the heading of the announcement
 - Create any body/text of the announcement you prefer using the WordPress editor
 - Add the category "announcement" to the post.
+- Publish the post
+- The announcement should now be displayed on the homepage (most recent announcement), in the all announcements page and be available on its own post page.
 ### Editing an existing announcement
 - Find the post either in `/wp-admin/` or in the front-end of the site
 - Select edit
