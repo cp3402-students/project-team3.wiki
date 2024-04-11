@@ -22,7 +22,7 @@ Announcements are viewed as either individual announcements, all announcements, 
 - Create any body/text of the announcement you prefer using the WordPress editor
 - Add the category "announcement" to the post.
 ### Editing an existing announcement
-- Find the announcement either in wp-admin or in the front-end of the site
+- Find the post either in `/wp-admin/` or in the front-end of the site
 - Select edit
 - Make any appropriate changes
 - Publish the edited announcement
