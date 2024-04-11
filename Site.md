@@ -23,7 +23,7 @@ At the top of the homepage an image will be displayed with a call to action sect
 	- Member call to action
 	- Logged-in non-member call to action
 	- Visitor call to action
-- Colors
+- Colours
 	- Background Colour
 		- The background colour of pages on the site.
 - Site Text
@@ -55,7 +55,6 @@ A non-member is:
 A member is:
 - A user that is a paying member of U3A Online
 
-
 #### Homepage Control Options
 - Call to Action Heading
 	- This is the text for the large heading displayed over the image.
@@ -67,7 +66,25 @@ A member is:
 	- This is where the button should link to
 		- For example, if visitors are being called to register an account it might point to $main-url/register/
 
+### Colours
 
+This customizer section allows you to control the background colour of all pages on the website.
+
+- Background Colour
+	- The selected colour is the background colour for all pages.
+	- This should update in real-time when you are editing it in the customizer.
+
+
+### Site Text
+
+This customizer section allows you to control the site-text displayed in the header and footer.
+
+- Header Text
+	- This text is displayed at the top of the header
+	- By default this is the U3A phone number and e-mail address.
+- Footer Text
+	- This is the text displayed at the bottom of the footer
+	- By default it is a small copyright section
 ## Announcements
 > Section explaining how to create new, or edit current announcements.
 
