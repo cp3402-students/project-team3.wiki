@@ -17,7 +17,7 @@ Announcements are viewed as either individual announcements, all announcements, 
 - Posts
 - Category: announcement
 ### Creating an announcement
-- Make a new post
+- Create a new post
 - Make the title of the post the heading of the announcement
 - Create any body/text of the announcement you prefer using the WordPress editor
 - Add the category "announcement" to the post.
@@ -29,23 +29,23 @@ Announcements are viewed as either individual announcements, all announcements, 
 - It should update everywhere announcements are displayed.
 ## Courses
 > Section explaining how to create new, or edit current course pages
-### An overview of courses
-Courses are 'posts' with the appropriate category (Course). This means updating the material of the post updates its appearance in the "All Courses" page.
+
+Courses are accessed through the "Course" page which uses the course custom template to display all courses separated by course category. As such courses are stored as WordPress posts with the category "course" and a single appropriate sub-category e.g. "history", "lifestyle", etc. A course with a leader course should have the category "course" and the sub-category "course with a leader". 
+
+#### At a Glance
+- Posts
+- Category: "course"
+	- Sub-category:  The subject of the course ("history") OR "course with a leader" for courses with tutors.
 ### Creating a new course
-- Navigate to $main-url/wp-admin/
-- Select posts on the top left of the page
-	- {image here}
-- Click "Add a new post"
-- Add course material to the post
-	- Add a title 
-	- Add a description
-	- !!! Figure out the PDF / Discussion Board adding of a new course.
-- Top right click settings
-	- {image here}
-- Click on the "Categories" section
-	- Select "Course" as the category
-	- Select the appropriate subject for the course (e.g. Nature, History, etc)
-- Publish or schedule the course (top right)
+- Create a new post
+- Make the title of the post the title of the course
+- Fill the details of the course using the WordPress editor
+	- Embed the course PDFs separated by dividers to allow users to open/close PDF parts.
+- Add the category "course"
+	- If the course is not tutor led, select (or create) an appropriate sub-category of course that is the courses subject. e.g. "history".
+	- If the course is tutor led, select the sub-category "course with a leader".
+- Publish the post
+- The course should now be displayed in the list of courses under the appropriate sub-category heading.
 
 ### Editing an existing course
 - Navigate to $main-url/wp-admin/
