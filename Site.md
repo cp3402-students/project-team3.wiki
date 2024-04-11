@@ -173,14 +173,21 @@ This is used to create the contact us form on the "Contact Us" page.
 
 #### Editing the Form
 - The form can be edited by going to `/wp-admin/`
-- !!!Steps here to edit form
+- Clicking on `Contact` in the left hand menu
+- Selecting `edit` on the Contact Us form.
+- From here you can add labels and text input fields
+- More Information: [Contact Form 7 Documentation](https://contactform7.com/docs/)
 
 ### Ultimate Team Member
 
 This is used to allow user registration and login pages. It controls the login page and user registration form.
 
-### Changing the Registration Form
-- !!! steps
+### Editing the User Forms
+- The form can be edited by going to `/wp-admin/`
+- Clicking on `Ultimate Member` in the left hand menu
+- Selecting `Forms` on the from the dropdown from Ultimate Member
+- From here you can edit the login and registration forms.
+- More Information: [Ultimate Member Documentation](https://docs.ultimatemember.com/)
 
 
 
