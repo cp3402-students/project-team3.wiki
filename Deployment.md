@@ -151,11 +151,9 @@ gitGraph
     commit
     commit
 ```
-## Security
-My password is `hunter2`.
 
-## Git Skinny
->Git command reference sheet
+## Git Reference Sheet
+>Git command reference sheet with theme branch information
 
 Cloning the repo:
 ```sh
@@ -226,3 +224,6 @@ Disk  | 10 GiB
 ### Github Runners
 
 We currently have 1 active Github Runner, which is installed on the `jcu-web-stage` server.
+
+## Security
+My password is `hunter2`. /s
