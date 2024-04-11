@@ -7,10 +7,10 @@ From the sample file:
 ## U3A Style Guide
 > Section explaining any design decisions made about the U3A project.
 > What colours? What font-families? etc.
-### Website Colours
+### Theme Colours
 
 #### Main
-These are the primary colours of the website. We decided on a a lighter blue than the current site as the primary colour. We went with a light blue background to reduce eye strain and increase contrast.
+These are the primary colours of the theme. We went with a light blue background to reduce eye strain and increase contrast.
 
 [<img src="./design/u3a-primary-colors.png" width="650"/>](./design/u3a-primary-colors.png)
 
