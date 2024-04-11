@@ -75,11 +75,19 @@ From the sample file:
 ### Clone Project Repo
 - Inside your project directory you should now have a directory called 'wordpress'
 - Navigate to ```wordpress/wp-content/themes/ ```
-- Run ```git clone https://github.com/cp3402-students/project-team3 u3a-theme ```
-    - This should create a folder called u3a-theme that contains the repo
+- Run the below git command to create a folder called u3a-theme that contains the repo
+	```
+  git clone https://github.com/cp3402-students/project-team3 u3a-theme 
+	```
 - Add your name to the "Team Members" section in the README.md
-- Commit your change (```git commit -m "Add my-name to team members"```)
-- Push the changes back to the remote (```git push```)
+- Commit your change using 
+	```
+	git commit -m "Add my-name to team members"
+	```
+- Push the changes back to the remote 
+	```
+	git push
+	```
 - Check the project repo on GitHub to make sure Git is working correctly 
 
 ## Workflow
@@ -89,7 +97,10 @@ From the sample file:
 The general workflow for adding features to u3a-theme is as follows:
 - Clone the repo
 	- The repository is designed to be placed inside ```wordpress/wp-content/themes/u3a-theme``` in your local development environment. No LDE? [See above](https://github.com/cp3402-students/project-team3/wiki/Deployment#local-development-environment--git-setup).
-	- Run ```git clone https://github.com/cp3402-students/project-team3 u3a-theme``` from inside /themes/ to clone the repo to the correct folder.
+	- Run the below git command from inside `/themes/` to clone the repo to the correct folder.
+		```
+		git clone https://github.com/cp3402-students/project-team3 u3a-theme
+		```
 
 ### Developing
 - Before developing any features for the theme, first checkout the correct branch.
@@ -104,9 +115,15 @@ The general workflow for adding features to u3a-theme is as follows:
 - This way the content is all in one place and can easily be migrated to the production server when it is ready.
 ### Testing on the staging server
 - When the `dev` branch is ready for testing it is merged with  the `stage` branch
-	- ```git checkout stage```
-	- ```git merge dev```
-	- ```git push```
+	 ```
+	 git checkout stage
+	 ```
+	```
+	git merge dev
+	```
+	```
+	git push
+	```
 - When the staging branch is updated a GitHub runner on the repo pushes these changes to the remote on the staging server so the theme can be seen in a semi-live environment for testing.
 
 ### Deploying the theme to the live server
