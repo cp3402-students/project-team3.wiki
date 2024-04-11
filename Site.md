@@ -50,15 +50,21 @@ Courses are accessed through the "Course" page which uses the course custom temp
 - The course should now be displayed in the list of courses under the appropriate sub-category heading.
 
 ### Editing an existing course
-- Navigate to $main-url/wp-admin/
-- Select posts on the top left of the page
-	- {image here}
-- Either find the course in the list or use the search in the top right to find the course post
-- Hover the title of the course and click "Edit"
-	- {image here}
-- Make changes to the course material
-- !!! What happens to the discussion board if it is edited.
-- Publish or schedule the announcement (top right)
+- Find the course post either in `/wp-admin/` or in the front-end of the site
+- Select edit
+- Make any appropriate changes
+- Publish the edited announcement
+- It should update everywhere announcements are displayed.
+
+### Hiding a Course
+- If a course is temporarily not on offer, but will return later we will simply un-publish the course post to hide it from the front-end of the site.
+	- Edit the appropriate course post
+	- In the post settings (top-right), select "switch to draft"
+	- This should un-publish the course post, which hides it from the front-end.
+
+### Removing a Course
+- If a course is being removed with no plans for it to return.
+- Delete the post 
 
 ## GEM Newsletters
 > Section explaining how GEM newsletters are added
