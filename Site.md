@@ -69,6 +69,14 @@ Courses are accessed through the "Course" page which uses the course custom temp
 ## GEM Newsletters
 > Section explaining how GEM newsletters are added
 
+Assuming GEM newsletters will continue being offered via MailChimp as the current site does, the GEM Newsletter links will be added manually to the GEMs page. 
+
+>[!TIP]
+>If preferred, the GEMS newsletter can be turned into posts with the category "GEMS" and then displayed via a custom template. The prototype assumes the current hosting of GEMs is the preferred method, but this can be updated in the future.
 ### Adding a new GEM Newsletter
-- !!! Complete this
+- Create and host the newsletter using MailChimp as it is currently done.
+- Open the GEMS page in the WordPress editor
+- Add the new GEMS newsletter directly under the heading "Previous Newsletters"
+	- Format: {Date} - Your GEMS Newsletter for {Month} {Year} 
+	- Everything after the - should link to the GEMS newsletter
 
