@@ -55,7 +55,8 @@ A non-member is:
 A member is:
 - A user that is a paying member of U3A Online
 
-#### Customizer Options
+
+#### Homepage Control Options
 - Call to Action Heading
 	- This is the text for the large heading displayed over the image.
 - Call to Action Text
