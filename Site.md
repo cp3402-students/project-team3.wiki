@@ -119,10 +119,12 @@ Courses are accessed through the "Course" page which uses the course custom temp
 - Create a new post
 - Make the title of the post the title of the course
 - Fill the details of the course using the WordPress editor
-	- Embed the course PDFs separated by dividers to allow users to open/close PDF parts.
+	- Embed the course PDFs inside "Details" blocks to allow users to open/close PDF parts.
+	- PDFs can be embedded using the "File" block
 - Add the category "course"
 	- If the course is not tutor led, select (or create) an appropriate sub-category of course that is the courses subject. e.g. "history".
 	- If the course is tutor led, select the sub-category "course with a leader".
+- In order to facilitate member discussion make sure comments are enabled for these posts
 - Publish the post
 - The course should now be displayed in the list of courses under the appropriate sub-category heading.
 
