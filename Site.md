@@ -8,6 +8,28 @@ From the sample file:
 >This document is a guide to maintaining the prototype site for U3A Online. 
 >The document assumes the user has general knowledge of using WordPress for creating and editing posts and pages.
 >- [WordPress Documentation Overview](https://wordpress.org/documentation/overview/)
+
+## The Theme Customizer
+> Section explaining the U3A Theme customizer options.
+
+At the top of the homepage an image will be displayed with a call to action section displayed over it. This is part of the U3A theme is editable in the WordPress Theme Customizer.
+
+### At a Glance ( What is available for editing in the customizer? )
+- Site Identity
+	- The Logo displayed in the header
+	- The tagline displayed in the header
+	- The site icon (the icon in the browser tab)
+- Homepage Control
+	- Member call to action
+	- Logged-in non-member call to action
+	- Visitor call to action
+- Colors
+	- Background Colour
+		- The background colour of pages on the site.
+- Site Text
+	- The information displayed in the header 
+		- Phone number, email, etc.
+
 ## Announcements
 > Section explaining how to create new, or edit current announcements.
 
@@ -79,4 +101,6 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 - Add the new GEMS newsletter directly under the heading "Previous Newsletters"
 	- Format: {Date} - Your GEMS Newsletter for {Month} {Year} 
 	- Everything after the - should link to the GEMS newsletter
+
+
 
