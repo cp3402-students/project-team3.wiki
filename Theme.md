@@ -110,3 +110,9 @@ This is a custom page template for any page with the $slug "courses".
 	- Displays all courses separated by sub-categories subjects.
 	- If the user is a member it allows them to click "View Course" otherwise it displayed a call to action for the user to sign-up.
 
+### course.php
+#### Description
+This is a custom template for any post with the category "course". 
+#### File Use
+- The file removes pagination for clicking to the next post.
+- The page hides the author and date published information.
