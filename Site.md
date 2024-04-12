@@ -196,7 +196,7 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 - The local U3A should now be displayed in the list of U3As.
 
 ### Adding U3As to map
-- SEE: TODO: Plugin link
+- SEE: [WP Store Locator](#wp-store-locator)
 
 ## Plugins 
 > Section overviewing the plugins in use in the prototype site.
@@ -243,7 +243,7 @@ This is used to create the team members cards for the Committee Support People a
 - More Information: [Team Members Plugin](https://wordpress.org/plugins/team-members/)
 
 
-### Store Locator 
+### WP Store Locator 
 
 This is used to display the local U3As in a searchable google map with points of interest.
 
