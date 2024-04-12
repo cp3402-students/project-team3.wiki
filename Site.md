@@ -229,30 +229,30 @@ This is used to allow user registration and login pages. It controls the login p
 This is used to create the team members cards for the Committee Support People and the Team of Committee of Management
 
 Create the team cars
-. The team cards are created and edited by going to /wp-admin 
-. Click on the Teams label on left hand side 
-. Click at top right next to teams title "add new"
-. At add title click on it and type a name for the team then on right hand side near bottom in the Publish box click on Publish at the bottom
-. Click on add member at bottom of the manage your team
-. Put in team member first name, last name and role.
-. Click on edit biography located below first name, then put in the person biography then when finished click update biography 
-. Upload member photo by clicking on "Upload photo" located above photo link
-. Click on the text box underneath photo link and paste the users profile page that was created 
-. Click on "update" button located in publish box right-hand side 
-.  Repeat process starting at click new member part until all of the team members are done
-. Click on All teams link located on leftside menu below Teams 
-. Get the shortcode for the team by copying the code 
-. Go to page where to put team cards paste code
-. To edit how many team cards appear per line, click on teams, then click on team name, then go to settings located near the top on right hand side then click update
-. More information:https://wordpress.org/plugins/team-members/'
+- The team cards are created and edited by going to /wp-admin 
+- Click on the Teams label on left hand side 
+- Click at top right next to teams title "add new"
+- At add title click on it and type a name for the team then on right hand side near bottom in the Publish box click on Publish at the bottom
+- Click on add member at bottom of the manage your team
+- Put in team member first name, last name and role.
+- Click on edit biography located below first name, then put in the person biography then when finished click update biography 
+- Upload member photo by clicking on "Upload photo" located above photo link
+- Click on the text box underneath photo link and paste the users profile page that was created 
+- Click on "update" button located in publish box right-hand side 
+-  Repeat process starting at click new member part until all of the team members are done
+- Click on All teams link located on leftside menu below Teams 
+- Get the shortcode for the team by copying the code 
+- Go to page where to put team cards paste code
+- To edit how many team cards appear per line, click on teams, then click on team name, then go to settings located near the top on right hand side then click update
+- More information:https://wordpress.org/plugins/team-members/'
 
 
 ### Store Locator ### 
 This is used to create the live u3a finder. 
 Editing the stores. 
-. Open google sheets 
-. Go to file located on menu of left side and click on it
-. Click on file and open the sheet 
-. Add the local u3a locations on sheet 
-. When finished click on extensions, then store locator mapper, then click on update to update map.   
-. For more information go to https://en-au.wordpress.org/plugins/wp-store-locator/ 
+- Open google sheets 
+- Go to file located on menu of left side and click on it
+- Click on file and open the sheet 
+- Add the local u3a locations on sheet 
+- When finished click on extensions, then store locator mapper, then click on update to update map.   
+- For more information go to https://en-au.wordpress.org/plugins/wp-store-locator/ 
