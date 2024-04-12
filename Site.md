@@ -245,3 +245,14 @@ Create the team cars
 . Go to page where to put team cards paste code
 . To edit how many team cards appear per line, click on teams, then click on team name, then go to settings located near the top on right hand side then click update
 . More information:https://wordpress.org/plugins/team-members/'
+
+
+### Store Locator ### 
+This is used to create the live u3a finder. 
+Editing the stores. 
+. Open google sheets 
+. Go to file located on menu of left side and click on it
+. Click on file and open the sheet 
+. Add the local u3a locations on sheet 
+. When finished click on extensions, then store locator mapper, then click on update to update map.   
+. For more information go to https://en-au.wordpress.org/plugins/wp-store-locator/ 
