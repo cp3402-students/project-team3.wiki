@@ -184,7 +184,7 @@ This is used to create the contact us form on the "Contact Us" page.
 
 This is used to allow user registration and login pages. It controls the login page and user registration form.
 
-### Editing the User Forms
+#### Editing the User Forms
 - The form can be edited by going to `/wp-admin/`
 - Clicking on `Ultimate Member` in the left hand menu
 - Selecting `Forms` on the from the dropdown from Ultimate Member
