@@ -243,7 +243,7 @@ This is used to create the team members cards for the Committee Support People a
 - More Information: [Team Members Plugin](https://wordpress.org/plugins/team-members/)
 
 
-### Store Locator 
+### WP Store Locator 
 
 This is used to display the local U3As in a searchable google map with points of interest.
 
