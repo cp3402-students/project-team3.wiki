@@ -250,7 +250,7 @@ We currently have 2 active GitHub Runners, which are installed on the `jcu-web-s
 The runners can sometimes fail to build and push. If this occurs the following steps should allow you to fix the issue and force the GitHub Action to work.
 
 1. SSH into the appropriate server
-	- SEE: [Web Servers]() & [Branches]() for details.
+	- SEE: [Web Servers](https://github.com/cp3402-students/project-team3/wiki/Deployment#web-servers) & [Branches](https://github.com/cp3402-students/project-team3/wiki/Deployment#branches) for details.
 2. Run the below command on the server to navigate to where the actions runner is located
 	```
 	cd /opt/github/runner/actions-runner
