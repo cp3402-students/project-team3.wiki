@@ -43,6 +43,14 @@ The icon is displayed on all pages in the browser tab.
 This customizer section is entirely custom to the U3A Theme.
 The section controls the "hero" section on the homepage. This section is what displays the image and text on that image on the homepage.
 
+#### Changing the Image
+- This is done via the post thumbnail of the page set as the homepage in WordPress.
+- Navigate to the page set as the homepage
+- Edit the page
+- On the right hand side in the menu add or replace the existing post thumbnail
+- Publish the new version of the page
+- The image should now be updated on the homepage.
+
 #### Visitor vs Non-member vs Member
 An important discussion for this customizer section is what is a visitor, non-member and member as the homepage section displays different information to different users based on this criteria.
 
