@@ -41,15 +41,7 @@ The icon is displayed on all pages in the browser tab.
 ### Homepage Control
 
 This customizer section is entirely custom to the U3A Theme.
-The section controls the "hero" section on the homepage. This section is what displays the image and text on that image at the top of the homepage.
-
-#### Changing the Image
-- This is done via the post thumbnail of the page set as the homepage in WordPress.
-- Navigate to the page set as the homepage
-- Edit the page
-- On the right hand side in the menu add or replace the existing post thumbnail
-- Publish the new version of the page
-- The image should now be updated on the homepage.
+The section controls the "hero" section on the homepage. This section is what displays the image and text on that image on the homepage.
 
 #### Visitor vs Non-member vs Member
 An important discussion for this customizer section is what is a visitor, non-member and member as the homepage section displays different information to different users based on this criteria.
@@ -204,7 +196,7 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 - The local U3A should now be displayed in the list of U3As.
 
 ### Adding U3As to map
-- SEE: 
+- SEE: TODO: Plugin link
 
 ## Plugins 
 > Section overviewing the plugins in use in the prototype site.
