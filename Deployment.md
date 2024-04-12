@@ -120,12 +120,8 @@ The general workflow for adding features to u3a-theme is as follows:
 ### Testing on the staging server
 - When the `dev` branch is ready for testing it is merged with  the `stage` branch
 	 ```
-	 git checkout stage
-	 ```
-	```
+	git checkout stage
 	git merge dev
-	```
-	```
 	git push
 	```
 - When the staging branch is updated a GitHub runner on the repo pushes these changes to the remote on the staging server so the theme can be seen in a semi-live environment for testing.
