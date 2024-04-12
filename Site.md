@@ -196,7 +196,7 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 - The local U3A should now be displayed in the list of U3As.
 
 ### Adding U3As to map
-- SEE: TODO: Plugin link
+- SEE: [WP Store Locator](#store-locator)
 
 ## Plugins 
 > Section overviewing the plugins in use in the prototype site.
