@@ -129,6 +129,25 @@ The general workflow for adding features to u3a-theme is as follows:
 	- This member then merges the pull request to main.
 - This will then activate a separate GitHub runner which pushes the content of the `main` branch to the live server.
 
+### Documentation
+#### Documentation Summary
+- Documentation is updated **as the theme develops**. Any change to the website, theme or deployment tools should be documented as soon as it occurs in the following files.
+- [Site.md](Site) : This is all documentation for the maintainer of the website. 
+	- For example, adding content to the website should be included here and specify if certain content should be posts or pages, what categories or tags, what plug-in integrations, etc.
+- [Theme.md](Theme) : This is all documentation relevant to developing the U3A theme.
+	- For example, any styling decisions such as colours should be included here. 
+	- Also, include information for any files that are custom or edited for this theme.
+- [Deployment.md](Deployment) : The current document. This should contain any information for creating, testing or deploying the theme.
+	- For example, if the server addresses change they should be updated in here.
+
+#### Creating & Editing Documentation
+- The documentation for the U3A theme is hosted on the Wiki.
+- To clone the Wiki repo into the current directory run the below command
+	```
+	git clone https://github.com/cp3402-students/project-team3.wiki.git
+	```
+- For any information about linking throughout the Wiki or including assets SEE: [GitHub Markdown Documentation](https://docs.github.com/en/get-started/writing-on-github)
+
 ### Adding client content for testing
 - This should be done on the staging server and then exported and brought into your local development environment if necessary.
 - This way the content is all in one place and can easily be migrated to the production server when it is ready.
