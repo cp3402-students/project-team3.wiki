@@ -164,9 +164,9 @@ gitGraph
     commit
     commit
     checkout stage
-    merge dev tag:"test dev"
+    merge dev tag:"test dev on staging server"
     checkout main
-    merge stage tag:"pull request to main"
+    merge stage tag:"pull request to main for deployment to production server"
     checkout dev
     commit
     commit
