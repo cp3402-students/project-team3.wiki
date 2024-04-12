@@ -85,6 +85,7 @@ This customizer section allows you to control the site-text displayed in the hea
 - Footer Text
 	- This is the text displayed at the bottom of the footer
 	- By default it is a small copyright section
+
 ## Announcements
 > Section explaining how to create new, or edit current announcements.
 
@@ -111,7 +112,7 @@ Announcements are viewed as either individual announcements, all announcements, 
 
 Courses are accessed through the "Course" page which uses the course custom template to display all courses separated by course category. As such courses are stored as WordPress posts with the category "course" and a single appropriate sub-category e.g. "history", "lifestyle", etc. A course with a leader course should have the category "course" and the sub-category "course with a leader". 
 
-#### At a Glance
+### At a Glance
 - Posts
 - Category: "courses"
 	- Sub-category:  The subject of the course ("history") OR "course with a leader" for courses with tutors.
@@ -164,8 +165,39 @@ Assuming GEM newsletters will continue being offered via MailChimp as the curren
 	- Format: {Date} - Your GEMS Newsletter for {Month} {Year} 
 	- Everything after the - should link to the GEMS newsletter
 
+## Local U3As
+> Section explaining how other U3As information is added to the site
 
-TODO: Adding a Local U3A.
+### At a Glance
+- Posts
+- Category: "Local-U3A"
+	- Sub-category:  The country of the U3A, e.g. "Australia-U3A" for an Australian based local U3A.
+- Fill in the table of contact information
+
+### Creating a new course
+- Create a new post
+- Make the title of the post the name of the U3A
+- Add a table containing:
+    - Address
+    - Suburb
+    - Post Code
+    - Region
+    - Country
+    - Phone
+    - E-mail
+    - Website
+    - State
+    - President
+    - Secretary
+    - Founded (Year Founded)
+    - No. of Members
+    - Description (Misc. information)
+- Publish the post
+- The local U3A should now be displayed in the list of U3As.
+
+### Adding U3As to map
+- SEE: TODO: Plugin link
+
 ## Plugins 
 > Section overviewing the plugins in use in the prototype site.
 
