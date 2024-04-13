@@ -14,11 +14,11 @@ These are the primary colours of the theme. We went with a light blue background
 
 [<img src="./design/u3a-primary-colors.png" width="650"/>](./design/u3a-primary-colors.png)
 
-- **\#2D69A7** - Primary colour
+- **\#067325** - Primary colour
 	- header/footer background
 	- primary-button background
 
-- **\#3974AD** - Secondary colour
+- **\058a0d;** - Secondary colour
 	- secondary-button outlines
 
 - **\#E2ECFF** - The primary background colour
