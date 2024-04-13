@@ -18,7 +18,7 @@ These are the primary colours of the theme. We went with a light blue background
 	- header/footer background
 	- primary-button background
 
-- **\#067325;** - Secondary colour
+- **\#3B;** - Secondary colour
 	- secondary-button outlines
 
 - **\#E2ECFF** - The primary background colour
